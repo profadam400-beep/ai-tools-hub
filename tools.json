@@ -1,0 +1,112 @@
+[
+  {
+    "id": "11",
+    "category": "Productivity",
+    "badge": "NEW",
+    "title": "Cruise",
+    "desc": "Navigate through your files effortlessly with the ultimate tool.",
+    "url": "https://www.cruiseapp.com/",
+    "affiliate_title": "",
+    "affiliate_url": ""
+  },
+  {
+    "id": "10",
+    "category": "Productivity",
+    "badge": "NEW",
+    "title": "Index for Mac",
+    "desc": "Find what you need quickly with Index for Mac's intuitive indexing.",
+    "url": "https://www.indexformac.com/",
+    "affiliate_title": "",
+    "affiliate_url": ""
+  },
+  {
+    "id": "9",
+    "category": "Productivity",
+    "badge": "NEW",
+    "title": "Featurebase",
+    "desc": "Stay ahead of the tech curve with Featurebase's trending tools.",
+    "url": "https://featurebase.app/",
+    "affiliate_title": "",
+    "affiliate_url": ""
+  },
+  {
+    "id": "8",
+    "category": "Productivity",
+    "badge": "NEW",
+    "title": "Cruise",
+    "desc": "Navigate through your files effortlessly with the ultimate tool.",
+    "url": "https://www.cruiseapp.com/",
+    "affiliate_title": "",
+    "affiliate_url": ""
+  },
+  {
+    "id": "7",
+    "category": "Productivity",
+    "badge": "NEW",
+    "title": "Index for Mac",
+    "desc": "Find what you need quickly with Index for Mac's intuitive indexing.",
+    "url": "https://www.indexformac.com/",
+    "affiliate_title": "",
+    "affiliate_url": ""
+  },
+  {
+    "id": "6",
+    "category": "Productivity",
+    "badge": "NEW",
+    "title": "Featurebase",
+    "desc": "Stay ahead of the tech curve with Featurebase's trending tools.",
+    "url": "https://featurebase.app/",
+    "affiliate_title": "",
+    "affiliate_url": ""
+  },
+  {
+    "id": "5",
+    "category": "Video AI",
+    "badge": "NEW",
+    "title": "Productivity AI",
+    "desc": "Automate tasks, enhance creativity, and simplify your workflow.",
+    "url": "https://productivity.ai",
+    "affiliate_title": "",
+    "affiliate_url": ""
+  },
+  {
+    "id": "4",
+    "category": "Audio AI",
+    "badge": "NEW",
+    "title": "Voice Recorder",
+    "desc": "Transcribe and analyze your voice conversations for insights.",
+    "url": "https://voice.ai/",
+    "affiliate_title": "",
+    "affiliate_url": ""
+  },
+  {
+    "id": "3",
+    "category": "Productivity",
+    "badge": "NEW",
+    "title": "AI Assistant",
+    "desc": "Enhance your productivity with AI-powered tasks and insights.",
+    "url": "https://www.aiassistant.com",
+    "affiliate_title": "",
+    "affiliate_url": ""
+  },
+  {
+    "id": "2",
+    "category": "Video AI",
+    "badge": "NEW",
+    "title": "AI Video Background Remover",
+    "desc": "Remove video backgrounds and add studio lighting in 1 click.",
+    "url": "https://www.capcut.com",
+    "affiliate_title": "",
+    "affiliate_url": ""
+  },
+  {
+    "id": "1",
+    "category": "Video AI",
+    "badge": "HOT",
+    "title": "AI Video Background Remover & Studio Light",
+    "desc": "Remove video backgrounds and add studio lighting in 1 click for free.",
+    "url": "https://www.capcut.com",
+    "affiliate_title": "Try Pro AI Video Suite (7-Day Free Trial)",
+    "affiliate_url": "https://your-affiliate-link-1.com"
+  }
+]

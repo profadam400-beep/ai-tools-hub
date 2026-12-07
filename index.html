@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechVault AI 2026 | Viral Free AI Tools & Pro Software</title>
+  <style>
+    :root { --bg: #070b14; --card: #0f172a; --border: #1e293b; --accent: #38bdf8; --primary: #2563eb; --gold: #f59e0b; --text: #f8fafc; --muted: #94a3b8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body { background: var(--bg); color: var(--text); padding: 20px; line-height: 1.6; }
+    .container { max-width: 740px; margin: 0 auto; }
+    
+    header { text-align: center; padding: 28px 0 18px; }
+    .top-pill { background: rgba(56, 189, 248, 0.1); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.3); padding: 4px 14px; border-radius: 50px; font-size: 12px; font-weight: 700; }
+    h1 { font-size: 32px; margin: 12px 0 8px; font-weight: 800; }
+    .subtitle { color: var(--muted); font-size: 15px; max-width: 540px; margin: 0 auto; }
+
+    .controls { margin: 20px 0; display: flex; flex-direction: column; gap: 12px; }
+    .search-box { width: 100%; padding: 14px 18px; background: var(--card); border: 1px solid var(--border); border-radius: 12px; color: #fff; font-size: 15px; outline: none; }
+    .categories { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; }
+    .cat-btn { background: var(--card); border: 1px solid var(--border); color: var(--muted); padding: 6px 14px; border-radius: 8px; cursor: pointer; font-size: 13px; font-weight: 600; white-space: nowrap; }
+    .cat-btn.active, .cat-btn:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+    .ad-banner { background: #0b1120; border: 1px dashed #1e293b; border-radius: 12px; padding: 10px; margin: 16px 0; text-align: center; min-height: 60px; }
+
+    .tool-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; gap: 15px; transition: 0.2s ease; }
+    .tool-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .tool-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 6px; }
+    .cat-tag { font-size: 11px; color: var(--accent); font-weight: 700; text-transform: uppercase; }
+    .status-badge { background: #10b981; color: #000; font-size: 10px; font-weight: 800; padding: 2px 7px; border-radius: 4px; }
+    .clicks-badge { font-size: 11px; color: #fbbf24; background: rgba(251, 191, 36, 0.1); padding: 2px 8px; border-radius: 4px; font-weight: 600; }
+    .tool-info h3 { font-size: 18px; margin-bottom: 4px; }
+    .tool-info p { font-size: 13.5px; color: var(--muted); }
+    .btn-access { background: linear-gradient(135deg, #2563eb, #3b82f6); color: #fff; border: none; padding: 12px 20px; border-radius: 10px; font-weight: 700; cursor: pointer; font-size: 14px; white-space: nowrap; }
+
+    .modal { display: none; position: fixed; inset: 0; background: rgba(3, 7, 18, 0.92); backdrop-filter: blur(6px); z-index: 999; align-items: center; justify-content: center; padding: 20px; }
+    .modal-box { background: var(--card); border: 1px solid #334155; border-radius: 18px; max-width: 470px; width: 100%; padding: 26px; text-align: center; }
+    .timer-display { font-size: 34px; font-weight: 800; color: var(--accent); margin: 10px 0; }
+    
+    .btn-final { display: none; width: 100%; padding: 14px; background: #10b981; color: #022c22; font-weight: 800; text-decoration: none; border-radius: 10px; font-size: 16px; margin-top: 12px; }
+    .btn-share-skip { width: 100%; padding: 11px; background: rgba(56, 189, 248, 0.15); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.4); border-radius: 10px; font-weight: 700; cursor: pointer; font-size: 13px; margin-top: 10px; }
+    .btn-affiliate { display: none; width: 100%; padding: 13px; background: linear-gradient(135deg, #f59e0b, #d97706); color: #000; font-weight: 800; text-decoration: none; border-radius: 10px; font-size: 14.5px; margin-top: 10px; }
+    .btn-cancel { margin-top: 14px; background: none; border: none; color: var(--muted); cursor: pointer; font-size: 13px; text-decoration: underline; }
+    footer { text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 12px; }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <span class="top-pill">VERIFIED AI DIRECTORY &bull; 2026</span>
+    <h1>TechVault AI Hub</h1>
+    <p class="subtitle">The exact free AI tools, hidden websites, and pro software deals featured in our daily tech videos.</p>
+  </header>
+
+  <div class="ad-banner"><!-- ضع كود إعلان البانر العلوي هنا --></div>
+
+  <div class="controls">
+    <input type="text" id="searchInput" class="search-box" placeholder="Search tools..." onkeyup="filterTools()" />
+    <div class="categories" id="categoryBar">
+      <button class="cat-btn active" onclick="setCategory('All', this)">All Tools</button>
+      <button class="cat-btn" onclick="setCategory('Video AI', this)">Video AI</button>
+      <button class="cat-btn" onclick="setCategory('Audio AI', this)">Audio AI</button>
+      <button class="cat-btn" onclick="setCategory('Productivity', this)">Productivity</button>
+    </div>
+  </div>
+
+  <div id="toolsContainer">Loading tools...</div>
+
+  <footer>
+    &copy; 2026 TechVault AI Hub. Disclosure: Some links may be affiliate partners at no extra cost to you.
+  </footer>
+</div>
+
+<div id="unlockModal" class="modal">
+  <div class="modal-box">
+    <span class="top-pill">LINK GENERATOR</span>
+    <h2 id="modalToolTitle" style="margin-top:12px; font-size:19px;">Preparing Your Link...</h2>
+    <div class="timer-display" id="timerValue">5</div>
+    
+    <button id="shareSkipBtn" class="btn-share-skip" onclick="shareToSkipTimer()">
+      Share Hub Link to Skip Timer & Unlock Instantly
+    </button>
+
+    <div class="ad-banner"><!-- ضع كود إعلان بانر 300x250 هنا --></div>
+
+    <a id="finalActionBtn" href="#" target="_blank" class="btn-final">Continue to Free Tool &rarr;</a>
+    <a id="affiliateActionBtn" href="#" target="_blank" rel="nofollow sponsored" class="btn-affiliate">
+      &#9733; Try Pro Alternative &rarr;
+    </a>
+    <button class="btn-cancel" onclick="closeModal()">Close Window</button>
+  </div>
+</div>
+
+<script>
+  const AD_NETWORK_LINKS = [
+    "YOUR_ADSTERRA_DIRECT_LINK",
+    "YOUR_HILLTOPADS_DIRECT_LINK",
+    "YOUR_MONETIZER_SMARTLINK"
+  ];
+
+  function getRotatedAdLink() {
+    const valid = AD_NETWORK_LINKS.filter(l => l && !l.startsWith("YOUR_"));
+    return valid.length ? valid[Math.floor(Math.random() * valid.length)] : "#";
+  }
+
+  let allTools = [];
+  let currentCategory = "All";
+  let countdownTimer;
+  let activeHasAffiliate = false;
+
+  function getToolClicks(id) {
+    const stored = parseInt(localStorage.getItem("clicks_" + id) || "0", 10);
+    const base = 420 + (parseInt(id, 10) * 137) % 950;
+    return base + stored;
+  }
+
+  function incrementToolClicks(id) {
+    const stored = parseInt(localStorage.getItem("clicks_" + id) || "0", 10);
+    localStorage.setItem("clicks_" + id, stored + 1);
+  }
+
+  async function loadTools() {
+    try {
+      const res = await fetch('tools.json');
+      allTools = await res.json();
+      renderTools(allTools);
+      const toolId = new URLSearchParams(window.location.search).get('tool');
+      if (toolId) triggerUnlock(toolId);
+    } catch (e) {
+      document.getElementById('toolsContainer').innerHTML = "<p>Failed to load tools.</p>";
+    }
+  }
+
+  function renderTools(list) {
+    const container = document.getElementById('toolsContainer');
+    container.innerHTML = list.map(tool => `
+      <div class="tool-card">
+        <div class="tool-info">
+          <div class="tool-meta">
+            <span class="cat-tag">${tool.category}</span>
+            ${tool.badge ? `<span class="status-badge">${tool.badge}</span>` : ''}
+            <span class="clicks-badge">&#128293; ${getToolClicks(tool.id).toLocaleString()} uses today</span>
+          </div>
+          <h3>${tool.title}</h3>
+          <p>${tool.desc}</p>
+        </div>
+        <button class="btn-access" onclick="triggerUnlock('${tool.id}')">Get Tool &rarr;</button>
+      </div>
+    `).join('');
+  }
+
+  function setCategory(cat, btn) {
+    currentCategory = cat;
+    document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    filterTools();
+  }
+
+  function filterTools() {
+    const q = document.getElementById('searchInput').value.toLowerCase();
+    renderTools(allTools.filter(t => (currentCategory === "All" || t.category === currentCategory) && (t.title.toLowerCase().includes(q) || t.desc.toLowerCase().includes(q))));
+  }
+
+  function unlockButtonsNow() {
+    clearInterval(countdownTimer);
+    document.getElementById('timerValue').textContent = "READY";
+    document.getElementById('shareSkipBtn').style.display = "none";
+    document.getElementById('finalActionBtn').style.display = "block";
+    if (activeHasAffiliate) {
+      document.getElementById('affiliateActionBtn').style.display = "block";
+    }
+  }
+
+  function shareToSkipTimer() {
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(window.location.origin + window.location.pathname);
+    }
+    unlockButtonsNow();
+  }
+
+  function triggerUnlock(id) {
+    const tool = allTools.find(t => String(t.id) === String(id));
+    if (!tool) return;
+    incrementToolClicks(id);
+    renderTools(allTools);
+
+    document.getElementById('modalToolTitle').textContent = tool.title;
+    document.getElementById('unlockModal').style.display = "flex";
+    document.getElementById('shareSkipBtn').style.display = "block";
+    
+    const finalBtn = document.getElementById('finalActionBtn');
+    const affBtn = document.getElementById('affiliateActionBtn');
+    finalBtn.style.display = "none";
+    affBtn.style.display = "none";
+
+    const adUrl = getRotatedAdLink();
+    finalBtn.href = adUrl !== "#" ? adUrl : tool.url;
+    finalBtn.onclick = function() {
+      if (adUrl !== "#") setTimeout(() => { window.location.href = tool.url; }, 1200);
+    };
+
+    activeHasAffiliate = Boolean(tool.affiliate_url && tool.affiliate_url.trim() !== "");
+    if (activeHasAffiliate) {
+      affBtn.href = tool.affiliate_url;
+      affBtn.innerHTML = `&#9733; ${tool.affiliate_title || "Try Pro Version"} &rarr;`;
+    }
+
+    let sec = 5;
+    document.getElementById('timerValue').textContent = sec;
+    clearInterval(countdownTimer);
+    countdownTimer = setInterval(() => {
+      sec--;
+      document.getElementById('timerValue').textContent = sec;
+      if (sec <= 0) unlockButtonsNow();
+    }, 1000);
+  }
+
+  function closeModal() {
+    clearInterval(countdownTimer);
+    document.getElementById('unlockModal').style.display = "none";
+  }
+
+  loadTools();
+</script>
+</body>
+</html>
