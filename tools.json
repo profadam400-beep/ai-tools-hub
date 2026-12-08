@@ -1,5 +1,35 @@
 [
   {
+    "id": "14",
+    "category": "Audio AI",
+    "badge": "NEW",
+    "title": "Hippo",
+    "desc": "Get your trending updates with Hippo, your digital assistant for staying on top!",
+    "url": "https://hippoapp.com",
+    "affiliate_title": "",
+    "affiliate_url": ""
+  },
+  {
+    "id": "13",
+    "category": "Video AI",
+    "badge": "NEW",
+    "title": "SubQ Savant",
+    "desc": "Discover trending trends, hashtags, and more with SubQ Savant!",
+    "url": "https://subqsavant.com",
+    "affiliate_title": "",
+    "affiliate_url": ""
+  },
+  {
+    "id": "12",
+    "category": "Video AI",
+    "badge": "NEW",
+    "title": "OpenBase",
+    "desc": "The best trending tool for tracking trending topics, links, and more!",
+    "url": "https://www.afterfault.com/openbase",
+    "affiliate_title": "",
+    "affiliate_url": ""
+  },
+  {
     "id": "11",
     "category": "Productivity",
     "badge": "NEW",
