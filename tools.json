@@ -1,5 +1,15 @@
 [
   {
+    "id": "24",
+    "category": "Video AI",
+    "badge": "NEW",
+    "title": "AI Video Background Remover",
+    "desc": "Remove video backgrounds and add studio lighting in 1 click.",
+    "url": "https://www.capcut.com",
+    "affiliate_title": "",
+    "affiliate_url": ""
+  },
+  {
     "id": "23",
     "category": "Audio AI",
     "badge": "NEW",
