@@ -1,5 +1,35 @@
 [
   {
+    "id": "20",
+    "category": "Audio AI",
+    "badge": "NEW",
+    "title": "Creative Conduit",
+    "desc": "Unlock your creativity with our free tech tools!",
+    "url": "https://creativetechniques.dev",
+    "affiliate_title": "",
+    "affiliate_url": ""
+  },
+  {
+    "id": "19",
+    "category": "Productivity",
+    "badge": "NEW",
+    "title": "Tech Wizards",
+    "desc": "Efficiency in action with our free tech tools!",
+    "url": "https://productivityfreewares.com",
+    "affiliate_title": "",
+    "affiliate_url": ""
+  },
+  {
+    "id": "18",
+    "category": "Video AI",
+    "badge": "NEW",
+    "title": "AI Adventures",
+    "desc": "Unlock endless possibilities with our free AI tools!",
+    "url": "https://www.freetechniques.com",
+    "affiliate_title": "",
+    "affiliate_url": ""
+  },
+  {
     "id": "17",
     "category": "Audio AI",
     "badge": "NEW",
