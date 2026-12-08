@@ -1,5 +1,35 @@
 [
   {
+    "id": "27",
+    "category": "Productivity",
+    "badge": "NEW",
+    "title": "Tech Hacks for Free",
+    "desc": "Discover innovative solutions for your tech.",
+    "url": "https://www.tech-hacks.com",
+    "affiliate_title": "",
+    "affiliate_url": ""
+  },
+  {
+    "id": "26",
+    "category": "Productivity",
+    "badge": "NEW",
+    "title": "AI Website Tools",
+    "desc": "Boost productivity with free tech hacks.",
+    "url": "https://www.ai-website-tools.com",
+    "affiliate_title": "",
+    "affiliate_url": ""
+  },
+  {
+    "id": "25",
+    "category": "Productivity",
+    "badge": "NEW",
+    "title": "Free AI Websites & Tech Hacks",
+    "desc": "Unlock AI capabilities with free tools.",
+    "url": "https://www.freeai.com",
+    "affiliate_title": "",
+    "affiliate_url": ""
+  },
+  {
     "id": "24",
     "category": "Video AI",
     "badge": "NEW",
